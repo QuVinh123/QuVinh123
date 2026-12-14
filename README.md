@@ -18,7 +18,7 @@ I specialize in **Natural Language Processing (NLP)**. I’m especially interest
 
 ### 🎯 Current Focus
 
-**How can a model tell when two descriptions mean the same thing?** A job posting might ask for “data visualization,” while a résumé says “built dashboards in Power BI.” In [AI_HR](https://github.com/QuVinh123/AI_HR), I combine semantic similarity with skill matching and years of experience. The app also shows the sentences behind a match so readers can check the evidence themselves.
+**How can a model tell when two descriptions mean the same thing?** A job posting might ask for “data visualization,” while a resume says “built dashboards in Power BI.” In [AI_HR](https://github.com/QuVinh123/AI_HR), I combine semantic similarity with skill matching and years of experience. The app also shows the sentences behind a match so readers can check the evidence themselves.
 
 ### 📚 Selected NLP Projects
 
